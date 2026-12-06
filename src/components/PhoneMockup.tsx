@@ -11,7 +11,7 @@ const mockScreenshots = [
   },
   {
     src: "/assets/Feed Screen.png",
-    name: "Interactive Community Feed",
+    name: "VIP Packages & Levels",
   }
 ];
 

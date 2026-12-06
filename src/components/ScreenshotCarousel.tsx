@@ -14,8 +14,8 @@ const screenshots = [
   {
     id: 2,
     src: "/assets/Feed Screen.png",
-    title: "Status Feed & Posts",
-    category: "Social Feed",
+    title: "VIP Packages & Levels",
+    category: "Rewards",
   },
   {
     id: 3,
