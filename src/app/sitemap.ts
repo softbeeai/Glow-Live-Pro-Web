@@ -1,7 +1,7 @@
 import { MetadataRoute } from "next";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = "https://glow-live-website.vercel.app";
+  const baseUrl = "https://glow-live-pro-web.vercel.app";
   const routes = [
     "",
     "/about",
